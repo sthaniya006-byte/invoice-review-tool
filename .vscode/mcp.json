@@ -1,0 +1,9 @@
+{
+	"servers": {
+		"Neon": {
+			"type": "http",
+			"url": "https://mcp.neon.tech/mcp?projectId=autumn-field-27891269"
+		}
+	},
+	"inputs": []
+}
